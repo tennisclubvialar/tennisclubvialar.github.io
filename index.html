@@ -6,12 +6,12 @@
 <meta name="description" content="Tennis Club Vialar, Roma: cinque campi a 200 metri dal Vaticano. Scuola tennis, agonistica, corsi adulti, preparazione atletica, tornei e classifica sociale.">
 <meta property="og:title" content="Tennis Club Vialar">
 <meta property="og:description" content="Tennis all'ombra di San Pietro. Scuola tennis, adulti, agonistica, tornei.">
-<meta property="og:image" content="https://www.devialar.com/assets/video/vialar-in-campo.jpg">
+<meta property="og:image" content="https://www.devialar.com/assets/foto/circolo-dall-alto-og.jpg">
 <link rel="canonical" href="https://www.devialar.com/">
 <meta property="og:url" content="https://www.devialar.com/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="it_IT">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"SportsClub","name":"Tennis Club Vialar","alternateName":"T.C. Vialar","url":"https://www.devialar.com/","logo":"https://www.devialar.com/assets/logo-bianco.png","image":"https://www.devialar.com/assets/video/vialar-in-campo.jpg","telephone":"+393481826195","email":"devialar@alice.it","sport":"Tennis","address":{"@type":"PostalAddress","streetAddress":"Via Paolo III, 12","addressLocality":"Roma","postalCode":"00165","addressCountry":"IT"},"sameAs":["https://www.instagram.com/tennisclubvialar"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SportsClub","name":"Tennis Club Vialar","alternateName":"T.C. Vialar","url":"https://www.devialar.com/","logo":"https://www.devialar.com/assets/logo-bianco.png","image":"https://www.devialar.com/assets/foto/circolo-dall-alto-og.jpg","telephone":"+393481826195","email":"devialar@alice.it","sport":"Tennis","address":{"@type":"PostalAddress","streetAddress":"Via Paolo III, 12","addressLocality":"Roma","postalCode":"00165","addressCountry":"IT"},"sameAs":["https://www.instagram.com/tennisclubvialar"]}</script>
 <link rel="icon" href="assets/logo-bianco.png">
 <style>:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0;font-family:system-ui,sans-serif}img{max-width:100%}[hidden]{display:none!important}</style>
 <title>Tennis Club Vialar</title>
@@ -635,6 +635,11 @@ body.nav-up .subnav{transform:translateY(-56px)}
 .roll-w b:nth-child(odd).on{color:#fff}
 .roll-w b:nth-child(even).on{color:#7DB8FF}
 @media (prefers-reduced-motion:reduce){.nav,.subnav,.roll-w b{transition:none}}
+
+/* foto del circolo dall'alto in apertura */
+.frame .hero-foto{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 40%;max-width:none;animation:kb 24s ease-in-out infinite alternate;transform-origin:50% 30%}
+@keyframes kb{from{transform:scale(1)}to{transform:scale(1.07)}}
+@media (prefers-reduced-motion:reduce){.frame .hero-foto{animation:none}}
 </style>
 </head>
 <body>
@@ -667,8 +672,7 @@ body.nav-up .subnav{transform:translateY(-56px)}
   </div>
   <div class="stage"><div class="frame" id="frame">
     <img class="wm" src="assets/logo-bianco.png" alt="Tennis Club Vialar">
-    <video id="heroVideo" src="assets/video/vialar-in-campo.mp4" poster="assets/video/vialar-in-campo.jpg" muted loop playsinline autoplay aria-label="Video: si gioca al Tennis Club Vialar"></video>
-    <button id="vbtn" aria-label="Metti in pausa il video"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="5" width="4" height="14"/><rect x="14" y="5" width="4" height="14"/></svg></button>
+    <img class="hero-foto" src="assets/foto/circolo-dall-alto.jpg" alt="I campi in terra rossa e il campo blu del Tennis Club Vialar visti dall’alto, tra i pini, con la cupola di San Pietro sullo sfondo" fetchpriority="high">
   </div></div>
 </header>
 
@@ -1044,8 +1048,6 @@ menu.onclick=()=>{const o=nav.classList.toggle('open');menu.setAttribute('aria-e
 nav.querySelectorAll('ul a').forEach(a=>a.onclick=()=>{nav.classList.remove('open');menu.setAttribute('aria-expanded',false)});
 const AV=(B.avvisi||[]).filter(attivo);
 if(AV.length){$('avvisi').hidden=false;let i=0;const show=()=>{$('avvisoTxt').textContent=AV[i%AV.length].testo;i++};show();if(AV.length>1&&!reduce)setInterval(()=>{$('avvisoTxt').style.opacity=0;setTimeout(()=>{show();$('avvisoTxt').style.opacity=1},400)},7000)}
-const hv=$('heroVideo'),vb=$('vbtn');if(reduce){hv.removeAttribute('autoplay');hv.pause()}
-vb.onclick=()=>{if(hv.paused){hv.play();vb.setAttribute('aria-label','Metti in pausa il video');vb.innerHTML='<svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="5" width="4" height="14"/><rect x="14" y="5" width="4" height="14"/></svg>'}else{hv.pause();vb.setAttribute('aria-label','Fai partire il video');vb.innerHTML=PLAY}};
 
 /* ---------- novità ---------- */
 const NEWS=MEDIA.filter(m=>m.scade&&m.tipo==='img'&&!/viagg/i.test(m.cat));LISTS.news=NEWS;
