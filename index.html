@@ -640,6 +640,25 @@ body.nav-up .subnav{transform:translateY(-56px)}
 .frame .hero-foto{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 40%;max-width:none;animation:kb 24s ease-in-out infinite alternate;transform-origin:50% 30%}
 @keyframes kb{from{transform:scale(1)}to{transform:scale(1.07)}}
 @media (prefers-reduced-motion:reduce){.frame .hero-foto{animation:none}}
+
+/* apertura a tutto schermo con la foto del circolo dall'alto */
+.hero.hero-full{position:relative;isolation:isolate;min-height:calc(100svh - 104px);display:flex;flex-direction:column;justify-content:flex-end;padding-block:clamp(90px,14vh,160px) clamp(64px,10vh,110px);color:#fff;background:#0B1530;overflow:hidden}
+.hero-full .hero-bg{position:absolute;inset:-4% 0 auto 0;width:100%;height:108%;object-fit:cover;object-position:50% 38%;max-width:none;z-index:-2;animation:kb 26s ease-in-out infinite alternate;transform-origin:50% 25%}
+.hero-full::after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(180deg,rgba(5,14,36,.35) 0%,rgba(5,14,36,0) 22%,rgba(5,14,36,.10) 45%,rgba(5,14,36,.72) 78%,rgba(5,14,36,.88) 100%)}
+.hero-full .in{position:relative}
+.hero-full .eyebrow{color:#fff!important;opacity:.92;text-shadow:0 1px 12px rgba(0,0,0,.4)}
+.hero-full h1{color:#fff;text-shadow:0 2px 30px rgba(0,0,0,.35)}
+.hero-full h1 em{color:#8CC2FF!important;-webkit-text-fill-color:#8CC2FF}
+.hero-full .lead{color:rgba(255,255,255,.9)!important;text-shadow:0 1px 14px rgba(0,0,0,.45)}
+.hero-full .ctas .link{color:#fff}
+.hero-full .ctas .btn{box-shadow:0 8px 24px rgba(0,0,0,.25)}
+.hero-wm{position:absolute;top:22px;left:max(22px,env(safe-area-inset-left,0px));height:58px;width:auto;opacity:.95;filter:drop-shadow(0 2px 10px rgba(0,0,0,.4));pointer-events:none;z-index:1}
+.hero-down{position:absolute;left:50%;bottom:18px;translate:-50% 0;width:44px;height:44px;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#fff;background:rgba(255,255,255,.16);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);animation:bob 2.2s ease-in-out infinite}
+@keyframes bob{50%{translate:-50% 6px}}
+@media (max-width:600px){.hero.hero-full{min-height:calc(100svh - 104px);padding-bottom:84px}.hero-wm{height:40px;top:14px}.hero-full .hero-bg{object-position:46% 40%}}
+@media (prefers-reduced-motion:reduce){.hero-full .hero-bg,.hero-down{animation:none}}
+.hero-full h1{font-size:clamp(42px,6.4vw,96px)!important;line-height:1.02}
+.hero-full .lead{font-size:clamp(17px,1.5vw,21px)}
 </style>
 </head>
 <body>
@@ -663,17 +682,15 @@ body.nav-up .subnav{transform:translateY(-56px)}
 </div></div>
 <div class="avvisi" id="avvisi" hidden><div class="in"><b>Avviso</b><p id="avvisoTxt"></p></div></div>
 
-<header class="hero" id="top">
+<header class="hero hero-full" id="top">
+  <img class="hero-bg" src="assets/foto/circolo-dall-alto.jpg" alt="I campi in terra rossa e il campo blu del Tennis Club Vialar visti dall’alto, tra i pini, con la cupola di San Pietro sullo sfondo" fetchpriority="high">
   <div class="in">
     <p class="eyebrow">Tennis Club Vialar · Roma</p>
     <h1>Tennis all’ombra<br>di <em>San Pietro.</em></h1>
     <p class="lead">Cinque campi tra pini e basiliche, a 200 metri dal Vaticano. Dove il gioco incontra la storia.</p>
     <div class="ctas"><a class="btn" href="#performance">Scopri Vialar Performance</a><a class="link" href="#bacheca">Guarda la bacheca ›</a></div>
   </div>
-  <div class="stage"><div class="frame" id="frame">
-    <img class="wm" src="assets/logo-bianco.png" alt="Tennis Club Vialar">
-    <img class="hero-foto" src="assets/foto/circolo-dall-alto.jpg" alt="I campi in terra rossa e il campo blu del Tennis Club Vialar visti dall’alto, tra i pini, con la cupola di San Pietro sullo sfondo" fetchpriority="high">
-  </div></div>
+  <a class="hero-down" href="#circolo" aria-label="Scorri al circolo"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><polyline points="6 9 12 15 18 9"/></svg></a>
 </header>
 
 <section class="statement" aria-label="Chi siamo"><div class="in"><p id="say">Un circolo dedicato solo al tennis. Si gioca, si cresce, ci si diverte: dai più piccoli agli agonisti, fino agli adulti che iniziano oggi.</p></div></section>
@@ -1221,10 +1238,11 @@ document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');i
 /* ---------- frase che si accende + video che si allarga ---------- */
 const say=$('say');say.innerHTML=say.textContent.split(' ').map(w=>'<span class="w">'+w+'</span>').join(' ');
 const words=[...say.querySelectorAll('.w')];if(reduce)words.forEach(w=>w.classList.add('on'));
-const frame=$('frame');
+const frame=$('frame');const hbg=document.querySelector('.hero-bg');
 function onScroll(){if(reduce)return;const vh=innerHeight;
-  const r=frame.parentElement.getBoundingClientRect();const p=Math.min(1,Math.max(0,(vh-r.top)/(vh*0.9)));
-  const w=frame.offsetWidth,g0=Math.max(16,(w-1120)/2,w*.06);frame.style.setProperty('--g',(g0*(1-p)).toFixed(1)+'px');frame.style.setProperty('--r',(28*(1-p)).toFixed(1)+'px');
+  if(frame){const r=frame.parentElement.getBoundingClientRect();const p=Math.min(1,Math.max(0,(vh-r.top)/(vh*0.9)));
+  const w=frame.offsetWidth,g0=Math.max(16,(w-1120)/2,w*.06);frame.style.setProperty('--g',(g0*(1-p)).toFixed(1)+'px');frame.style.setProperty('--r',(28*(1-p)).toFixed(1)+'px');}
+  if(hbg&&scrollY<vh*1.2)hbg.style.translate='0 '+(scrollY*0.35).toFixed(1)+'px';
   const sr=say.getBoundingClientRect();const q=Math.min(1,Math.max(0,(vh*0.85-sr.top)/(sr.height+vh*0.35)));const k=Math.round(q*words.length);words.forEach((w,i)=>w.classList.toggle('on',i<k))}
 let tick=false;addEventListener('scroll',()=>{if(!tick){tick=true;requestAnimationFrame(()=>{onScroll();tick=false})}},{passive:true});addEventListener('resize',onScroll);onScroll();
 
