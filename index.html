@@ -659,6 +659,25 @@ body.nav-up .subnav{transform:translateY(-56px)}
 @media (prefers-reduced-motion:reduce){.hero-full .hero-bg,.hero-down{animation:none}}
 .hero-full h1{font-size:clamp(42px,6.4vw,96px)!important;line-height:1.02}
 .hero-full .lead{font-size:clamp(17px,1.5vw,21px)}
+
+/* apertura: testo in basso a sinistra, foto più libera */
+@media (min-width:761px){
+ .hero.hero-full{text-align:left;justify-content:flex-end;padding-block:clamp(80px,12vh,140px) clamp(56px,9vh,96px)}
+ .hero-full .in{width:100%}
+ .hero-full .in>*{max-width:620px}
+ .hero-full h1{font-size:clamp(40px,5vw,76px)!important;margin-top:8px}
+ .hero-full .lead{margin:16px 0 0;max-width:520px}
+ .hero-full .ctas{justify-content:flex-start;margin-top:24px}
+ .hero-full::after{background:linear-gradient(90deg,rgba(5,14,36,.78) 0%,rgba(5,14,36,.45) 32%,rgba(5,14,36,0) 58%),linear-gradient(180deg,rgba(5,14,36,0) 55%,rgba(5,14,36,.55) 100%)}
+ .hero-down{left:auto;right:max(28px,env(safe-area-inset-right,0px));translate:0 0}
+ @keyframes bob{50%{translate:0 6px}}
+}
+@media (max-width:760px){
+ .hero-full h1{font-size:clamp(36px,10vw,48px)!important}
+ .hero-full::after{background:linear-gradient(180deg,rgba(5,14,36,.25) 0%,rgba(5,14,36,0) 18%,rgba(5,14,36,0) 42%,rgba(5,14,36,.75) 72%,rgba(5,14,36,.9) 100%)}
+ .hero-full .hero-bg{object-position:60% 45%}
+ .hero-full .lead{font-size:16px}
+}
 </style>
 </head>
 <body>
