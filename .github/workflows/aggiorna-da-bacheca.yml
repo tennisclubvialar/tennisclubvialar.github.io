@@ -1,0 +1,26 @@
+name: Aggiorna il sito dalla bacheca
+on:
+  schedule:
+    - cron: '23 4 * * *'
+    - cron: '23 13 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  aggiorna:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: tennisclubvialar/bacheca
+          path: _bacheca
+      - name: Copia i dati della bacheca
+        run: python3 scripts/aggiorna_da_bacheca.py _bacheca .
+      - name: Salva le modifiche
+        run: |
+          rm -rf _bacheca
+          git config user.name "Aggiornamento automatico"
+          git config user.email "actions@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then echo "Niente da aggiornare"; else git commit -m "Sito aggiornato dalla bacheca" && git push; fi

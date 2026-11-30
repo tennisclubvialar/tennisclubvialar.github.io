@@ -10,12 +10,19 @@ const BACHECA = {
   /* Striscia avvisi in basso: compare solo se qui c'è almeno un avviso, es. "Circolo chiuso il 25 dicembre".
      Per farlo sparire da solo: { testo: "...", finoAl: "AAAA-MM-GG" } (resta visibile fino a quel giorno compreso) */
   avvisi: [
+    { testo: "Torneo Sociale · Open Maschile: iscrizioni chiuse! 29 iscritti, i match iniziano questa settimana. La segreteria vi contatta sul gruppo WhatsApp del tabellone. In bocca al lupo a tutti!", finoAl: "2026-11-29" },
     { testo: "Scuola Adulti · II trimestre: il rinnovo è automatico. Chi non vuole rinnovare lo comunica in segreteria entro lunedì 23 novembre, pagamento entro venerdì 27 novembre. Pausa natalizia dal 24 dicembre al 4 gennaio", finoAl: "2026-11-27" },
     { testo: "Sabato 21 novembre ore 11:00 · Body Flow: open day gratuito di pilates, ingresso libero per tutti e tutte", finoAl: "2026-11-21" },
+    { testo: "Sabato 28 novembre ore 11:00 · Body Flow, secondo appuntamento di pilates: lezione singola 10 €, pacchetto 4 lezioni in 30 giorni 30 €. Info in segreteria", finoAl: "2026-11-28" },
+    { testo: "Vialar Finals 2026: Valerio De Sanctis è il campione! Finale vinta contro un grande Sergio D'Andrea. Complimenti a tutti gli 8 finalisti!", finoAl: "2026-12-13" },
     { testo: "Sabato 21 novembre 8:00-14:00 · Move better, play better: valutazione fisioterapica gratuita di 30 minuti, sono rimasti solo 4 posti! Prenota in segreteria", finoAl: "2026-11-21" }
   ],
   /* Torneo Sociale in primo piano: queste categorie girano molto più spesso (iscritti + info), fino al giorno indicato compreso */
   socialeFocus: { categorie: ["Open Maschile", "Over 50 Maschile"], finoAl: "2026-11-23" },
+  /* Categorie con iscrizioni chiuse in anticipo rispetto al calendario */
+  socialeChiuse: ["Open Maschile"],
+  /* Tabellone al via: slide con gli iscritti e "si gioca", fino al giorno indicato compreso */
+  socialeAlVia: [{ categoria: "Open Maschile", finoAl: "2026-11-29" }],
   // Domenica del torneo: dalle 10:45 alle 15:30 la bacheca mostra soprattutto le info live per i partecipanti
   modalitaTorneo: { data: "2026-11-15", dalle: "10:00", alle: "23:59" },
   /* Calendario della stagione: stato "fatto" oppure "da fare". Solo il mese, perché le date possono cambiare. */
@@ -56,13 +63,38 @@ const BACHECA = {
     { immagine: "assets/locandine/diventa-partner-bacheca.jpg", verticale: "assets/locandine/diventa-partner-storia.jpg", pieno: true, titolo: "Diventa partner del T.C. Vialar" },
     { immagine: "assets/locandine/move-better-bacheca.jpg", verticale: "assets/locandine/move-better-storia.jpg", pieno: true, sfondo: "#070707", finoAl: "2026-11-21", titolo: "Move better, play better" },
     // Torneo Sociale 2026-27: in bacheca fino alla chiusura dell'ultima iscrizione (Open Femminile, lun 8 marzo)
+    { immagine: "assets/locandine/tabellone-open-maschile.svg", pieno: true, sfondo: "#081238", finoAl: "2027-03-08", titolo: "Torneo Sociale 2026-27: tabellone Open Maschile" },
     { immagine: "assets/locandine/torneo-sociale-1.jpg", verticale: "assets/locandine/torneo-sociale-1-storia.jpg", pieno: true, sfondo: "#081238", finoAl: "2027-03-08", titolo: "Torneo Sociale 2026-27: lascia il segno" },
-    { immagine: "assets/locandine/torneo-sociale-2.jpg", pieno: true, sfondo: "#081238", finoAl: "2027-03-08", titolo: "Torneo Sociale 2026-27: categorie e date" },
+    { immagine: "assets/locandine/torneo-sociale-2.jpg", verticale: "assets/locandine/torneo-sociale-2-storia.jpg", pieno: true, sfondo: "#081238", finoAl: "2027-03-08", titolo: "Torneo Sociale 2026-27: categorie e date" },
     { immagine: "assets/locandine/torneo-sociale-3.jpg", verticale: "assets/locandine/torneo-sociale-3-storia.jpg", pieno: true, sfondo: "#081238", finoAl: "2027-03-08", titolo: "Torneo Sociale 2026-27: come si gioca" },
     { immagine: "assets/locandine/scuola-adulti-rinnovo-bacheca.jpg", verticale: "assets/locandine/scuola-adulti-rinnovo-storia.jpg", pieno: true, sfondo: "#6b2c1a", finoAl: "2026-11-27", titolo: "Scuola Adulti II trimestre: rinnovo automatico" },
-    { immagine: "assets/locandine/body-flow-bacheca.jpg", verticale: "assets/locandine/body-flow-storia.jpg", pieno: true, sfondo: "#140829", finoAl: "2026-11-21", titolo: "Body Flow: open day di pilates" }
+    { immagine: "assets/locandine/body-flow-bacheca.jpg", verticale: "assets/locandine/body-flow-storia.jpg", pieno: true, sfondo: "#140829", finoAl: "2026-11-21", titolo: "Body Flow: open day di pilates" },
+    { immagine: "assets/locandine/body-flow-2-bacheca.jpg", verticale: "assets/locandine/body-flow-2-storia.jpg", pieno: true, sfondo: "#140829", finoAl: "2026-11-28", titolo: "Body Flow: secondo appuntamento di pilates" },
+    { immagine: "assets/locandine/vialar-finals-campione-bacheca.jpg", verticale: "assets/locandine/vialar-finals-campione-storia.jpg", pieno: true, sfondo: "#163064", finoAl: "2026-12-20", titolo: "Vialar Finals 2026: Valerio De Sanctis campione" },
+    { immagine: "assets/locandine/black-friday-breakpoint-bacheca.jpg", verticale: "assets/locandine/black-friday-breakpoint-verticale.jpg", pieno: true, sfondo: "#ffffff", finoAl: "2026-11-28", titolo: "Black Friday Break Point: 30% sulle racchette da tennis per i soci" },
+    { immagine: "assets/locandine/open-maschile-tabellone-bacheca-1.jpg", verticale: "assets/locandine/open-maschile-tabellone-storia-1.jpg", pieno: true, sfondo: "#081238", finoAl: "2027-01-15", titolo: "Torneo Sociale Open Maschile: il tabellone fino agli ottavi" },
+    { immagine: "assets/locandine/open-maschile-tabellone-bacheca-2.jpg", verticale: "assets/locandine/open-maschile-tabellone-storia-5.jpg", pieno: true, sfondo: "#081238", finoAl: "2027-01-15", titolo: "Torneo Sociale Open Maschile: ottavi, quarti, semifinali e finale" }
   ],
   slide: [
+    {
+      tipo: "postiadulti", finoAl: "2026-12-22", durata: 18,
+      kicker: "Corso adulti · 2° trimestre",
+      livelli: {
+        A: "Palleggi regolarmente da fondo campo, conosci il punteggio e giochi già match",
+        B: "Scambi da fondo con discreta regolarità, ma devi ancora migliorare la tecnica",
+        C: "Sei principiante",
+        D: "Hai giocato poco o mai, al massimo qualche piccolo corso"
+      },
+      gruppi: [
+        { giorni: "Lunedì · Mercoledì", ora: "13–14", liv: "C", posti: 1, inizio: "2026-12-02T13:00" },
+        { giorni: "Lunedì · Mercoledì", ora: "19–20", liv: "D", posti: 1, inizio: "2026-12-02T19:00" },
+        { giorni: "Martedì · Giovedì", ora: "14–15", liv: "C", posti: 1, inizio: "2026-12-10T14:00" },
+        { giorni: "Martedì · Giovedì", ora: "13–14", liv: "A", posti: 1, inizio: "2026-12-15T13:00" },
+        { giorni: "Martedì · Giovedì", ora: "19–20", liv: "B", posti: 1, inizio: "2026-12-17T19:00" },
+        { giorni: "Martedì · Giovedì", ora: "20–21", liv: "B", posti: 1, inizio: "2026-12-22T20:00" },
+        { giorni: "Martedì · Giovedì", ora: "20–21", liv: "C", posti: 2, inizio: "2026-12-22T20:00" }
+      ]
+    },
     {
       tipo: "testo", finoAl: "2026-11-15", durata: 15,
       kicker: "Domenica 15 novembre · ore 11:00",
@@ -161,6 +193,20 @@ const BACHECA = {
       titolo: "Lascia il segno",
       testo: "4 categorie, singolare e doppio, e una grande festa delle finali domenica 4 aprile. Iscrizioni in segreteria: si parte sabato 28 novembre.",
       video: "assets/video/torneo-sociale-reel.mp4", poster: "assets/video/torneo-sociale-reel.jpg"
+    },
+    {
+      tipo: "video", finoAl: "2026-12-20", durata: 29,
+      kicker: "Vialar Finals 2026",
+      titolo: "Campione Valerio De Sanctis",
+      testo: "Finale vinta contro un grande Sergio D'Andrea. Un pomeriggio di grande tennis: grazie a tutti gli 8 finalisti!",
+      video: "assets/video/vialar-finals-2026.mp4", poster: "assets/video/vialar-finals-2026.jpg"
+    },
+    {
+      tipo: "video", finoAl: "2026-12-13", durata: 33,
+      kicker: "Scuola Tennis · FITP Junior Program",
+      titolo: "In campo per crescere",
+      testo: "Alessandro, Giovanni, Jacopo ed Emma al Junior Program della Federazione: confronto, crescita e tanto divertimento. Bravi ragazzi!",
+      video: "assets/video/fitp-junior-program.mp4", poster: "assets/video/fitp-junior-program.jpg"
     },
     {
       tipo: "video",
