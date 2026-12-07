@@ -16,7 +16,7 @@ jobs:
           repository: tennisclubvialar/bacheca
           path: _bacheca
       - name: Copia i dati della bacheca
-        run: python3 scripts/aggiorna_da_bacheca.py _bacheca .
+        run: PYTHONDONTWRITEBYTECODE=1 python3 scripts/aggiorna_da_bacheca.py _bacheca .
       - name: Salva le modifiche
         run: |
           rm -rf _bacheca
