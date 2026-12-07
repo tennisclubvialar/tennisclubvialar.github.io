@@ -2,6 +2,8 @@
 <html lang="it">
 <head>
 <meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' blob:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="description" content="Tennis Club Vialar, Roma: cinque campi a 200 metri dal Vaticano. Scuola tennis, agonistica, corsi adulti, preparazione atletica, tornei e classifica sociale.">
 <meta property="og:title" content="Tennis Club Vialar">
@@ -16,8 +18,8 @@
 <style>:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0;font-family:system-ui,sans-serif}img{max-width:100%}[hidden]{display:none!important}</style>
 <title>Tennis Club Vialar</title>
 <meta name="claude:viewport-fit-sides" content="cover">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap">
+
+<link rel="stylesheet" href="assets/fonts/fonts.css">
 <style>
 [hidden]{display:none!important}
 /* Layout: sezioni a tutta larghezza che alternano bianco, grigio chiaro e nero, come una pagina prodotto; contenuto centrato a 1080px.
@@ -722,7 +724,7 @@ footer.sfoot .sf-legal{border-top:1px solid #1B2A44;margin:30px 0 0;padding-top:
       <li><a href="campi-e-prezzi.html">Campi e prezzi</a></li>
       <li><a href="tornei.html">Tornei</a></li><li><a href="en/" lang="en">EN</a></li>
     </ul>
-    <a class="btn" href="https://wa.me/393926218466" target="_blank" rel="noopener">Scrivici</a>
+    <a class="btn" href="https://wa.me/393926218466" target="_blank" rel="noopener noreferrer">Scrivici</a>
     <button class="menu" id="menu" aria-label="Apri il menu" aria-expanded="false"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="8" x2="21" y2="8"/><line x1="3" y1="16" x2="21" y2="16"/></svg></button>
   </div>
 </nav>
@@ -798,7 +800,7 @@ footer.sfoot .sf-legal{border-top:1px solid #1B2A44;margin:30px 0 0;padding-top:
         <h3>Allenati da atleta.<br>Mattino o pomeriggio.</h3>
         <p>Stiamo attivando gruppi di atleti che si allenano al circolo sia al mattino sia al pomeriggio, seguiti da maestri e preparatori, con report periodici sui progressi.</p>
         <div class="pc-slots"><span><b>Mattino</b>classi per atleti</span><span><b>Pomeriggio</b>classi per atleti</span></div>
-        <a class="btn" href="https://wa.me/393926218466?text=Ciao%2C%20vorrei%20informazioni%20sulle%20classi%20del%20Settore%20tecnico%20per%20atleti" target="_blank" rel="noopener">Candidati per il gruppo</a>
+        <a class="btn" href="https://wa.me/393926218466?text=Ciao%2C%20vorrei%20informazioni%20sulle%20classi%20del%20Settore%20tecnico%20per%20atleti" target="_blank" rel="noopener noreferrer">Candidati per il gruppo</a>
       </div>
     </div>
     <div class="pstaff rise">
@@ -904,7 +906,7 @@ footer.sfoot .sf-legal{border-top:1px solid #1B2A44;margin:30px 0 0;padding-top:
   <div class="in"><div class="avlist rise" id="avlist"></div></div>
   <div class="rail" id="rnews"></div>
   <div class="in">
-    <div class="head" style="margin-top:40px"><h3 style="font-size:28px;font-weight:700">Su Instagram</h3><a class="link" href="https://www.instagram.com/tennisclubvialar/" target="_blank" rel="noopener">@tennisclubvialar ›</a></div>
+    <div class="head" style="margin-top:40px"><h3 style="font-size:28px;font-weight:700">Su Instagram</h3><a class="link" href="https://www.instagram.com/tennisclubvialar/" target="_blank" rel="noopener noreferrer">@tennisclubvialar ›</a></div>
     <div class="ig" id="ig"></div>
   </div>
 </section>
@@ -927,7 +929,7 @@ footer.sfoot .sf-legal{border-top:1px solid #1B2A44;margin:30px 0 0;padding-top:
     <p class="more rise"><a class="more-btn" href="tornei.html">Tornei, albo d’oro e classifica <span aria-hidden="true">›</span></a></p>
     <p class="lead rise" style="margin-top:18px">Per i soci del circolo: Torneo Sociale, rodei e classifica sociale aggiornata ogni lunedì. Si gioca, ci si sfida e si sale.</p>
     <div class="lb-wrap rise">
-      <div class="head"><div><h3 class="h3x">Classifica sociale</h3><p class="src" id="clSrc"></p></div><a class="btn" href="https://vialadder.com" target="_blank" rel="noopener">Entra su vialadder.com</a></div>
+      <div class="head"><div><h3 class="h3x">Classifica sociale</h3><p class="src" id="clSrc"></p></div><a class="btn" href="https://vialadder.com" target="_blank" rel="noopener noreferrer">Entra su vialadder.com</a></div>
       <div class="ctabs" id="clTabs" role="tablist"></div>
       <div class="podium" id="podium"></div>
       <ol class="ranks" id="ranks"></ol>
@@ -978,7 +980,7 @@ footer.sfoot .sf-legal{border-top:1px solid #1B2A44;margin:30px 0 0;padding-top:
     <p class="eyebrow rise">Partner</p>
     <h2 class="h2 rise">Grazie a chi ci sostiene.</h2>
     <div class="logos" id="logos"></div>
-    <p style="margin-top:28px"><a class="link" href="https://wa.me/393926218466?text=Ciao%2C%20vorrei%20informazioni%20per%20diventare%20partner%20del%20T.C.%20Vialar" target="_blank" rel="noopener">Diventa partner del Tennis Club Vialar ›</a></p>
+    <p style="margin-top:28px"><a class="link" href="https://wa.me/393926218466?text=Ciao%2C%20vorrei%20informazioni%20per%20diventare%20partner%20del%20T.C.%20Vialar" target="_blank" rel="noopener noreferrer">Diventa partner del Tennis Club Vialar ›</a></p>
   </div>
 </section>
 
@@ -997,10 +999,10 @@ footer.sfoot .sf-legal{border-top:1px solid #1B2A44;margin:30px 0 0;padding-top:
     <h2 class="h2 rise">Scrivici. Ti rispondiamo noi.</h2>
     <div class="split">
       <div class="ch rise">
-        <a class="big wa" href="https://wa.me/393926218466" target="_blank" rel="noopener"><div><span>WhatsApp · Segreteria</span><b>392 621 8466</b><span>Campi, scuola adulti, Cerca Compagno, incordature, shop</span></div><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><polyline points="9 5 16 12 9 19"/></svg></a>
+        <a class="big wa" href="https://wa.me/393926218466" target="_blank" rel="noopener noreferrer"><div><span>WhatsApp · Segreteria</span><b>392 621 8466</b><span>Campi, scuola adulti, Cerca Compagno, incordature, shop</span></div><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><polyline points="9 5 16 12 9 19"/></svg></a>
         <a class="big" href="tel:+393481826195"><div><span>Scuola Tennis</span><b>348 182 6195</b><span>Bambini e ragazzi</span></div><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><polyline points="9 5 16 12 9 19"/></svg></a>
         <a class="big" href="mailto:devialar@alice.it"><div><span>Email</span><b>devialar@alice.it</b></div><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><polyline points="9 5 16 12 9 19"/></svg></a>
-        <a class="big wa-green" href="https://chat.whatsapp.com/DfALH8CXwwS9tKxs5amval" target="_blank" rel="noopener"><div><span>Community WhatsApp</span><b>Entra nella community</b><span>Novità, eventi e avvisi del circolo</span></div><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><polyline points="9 5 16 12 9 19"/></svg></a>
+        <a class="big wa-green" href="https://wa.me/393926218466?text=Ciao!%20Sono%20socio%2Fa%20e%20vorrei%20entrare%20nella%20community%20WhatsApp%20del%20circolo." target="_blank" rel="noopener noreferrer"><div><span>Community WhatsApp</span><b>Entra nella community</b><span>Novità, eventi e avvisi del circolo</span></div><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><polyline points="9 5 16 12 9 19"/></svg></a>
       </div>
       <div class="rise">
         <div class="hours">
@@ -1012,8 +1014,8 @@ footer.sfoot .sf-legal{border-top:1px solid #1B2A44;margin:30px 0 0;padding-top:
         <div class="addr">
           <p><b>Via Paolo III, 12 · Roma</b></p>
           <p>Per frequentare il circolo tutti i soci devono aver letto e accettato il <a href="regolamento.html" style="color:#fff">regolamento del circolo</a>.</p>
-          <a class="link" style="color:var(--blue-hi)" href="https://www.google.com/maps/search/?api=1&query=Via+Paolo+III+12+Roma" target="_blank" rel="noopener">Apri in Google Maps ›</a>
-          <a class="link" style="color:var(--blue-hi)" href="https://g.page/r/CXh-i2Dn9xjAEAE/review" target="_blank" rel="noopener">Lasciaci 5 stelle su Google ›</a>
+          <a class="link" style="color:var(--blue-hi)" href="https://www.google.com/maps/search/?api=1&query=Via+Paolo+III+12+Roma" target="_blank" rel="noopener noreferrer">Apri in Google Maps ›</a>
+          <a class="link" style="color:var(--blue-hi)" href="https://g.page/r/CXh-i2Dn9xjAEAE/review" target="_blank" rel="noopener noreferrer">Lasciaci 5 stelle su Google ›</a>
         </div>
       </div>
     </div>
@@ -1022,14 +1024,14 @@ footer.sfoot .sf-legal{border-top:1px solid #1B2A44;margin:30px 0 0;padding-top:
 
 <footer class="sfoot" style="padding-bottom:calc(96px + env(safe-area-inset-bottom,0px))"><div class="in">
   <div class="sf-cols">
-    <div><h4>Tennis Club Vialar</h4><ul><li>Via Paolo III, 12 · Roma</li><li><a href="https://www.google.com/maps/search/?api=1&query=Tennis+Club+Vialar+Via+Paolo+III+12+Roma" target="_blank" rel="noopener">Indicazioni su Google Maps</a></li><li><a href="https://g.page/r/CXh-i2Dn9xjAEAE/review" target="_blank" rel="noopener">Lascia una recensione</a></li></ul></div>
+    <div><h4>Tennis Club Vialar</h4><ul><li>Via Paolo III, 12 · Roma</li><li><a href="https://www.google.com/maps/search/?api=1&query=Tennis+Club+Vialar+Via+Paolo+III+12+Roma" target="_blank" rel="noopener noreferrer">Indicazioni su Google Maps</a></li><li><a href="https://g.page/r/CXh-i2Dn9xjAEAE/review" target="_blank" rel="noopener noreferrer">Lascia una recensione</a></li></ul></div>
     <div><h4>Attività</h4><ul><li><a href="scuola-tennis.html">Scuola Tennis</a></li><li><a href="settore-tecnico.html">Settore tecnico</a></li><li><a href="adulti.html">Adulti e preparazione atletica</a></li><li><a href="tornei.html">Tornei e classifica</a></li><li><a href="campi-e-prezzi.html">Campi e prezzi</a></li><li><a href="regolamento.html">Regolamento</a></li><li><a href="en/" lang="en">English</a></li></ul></div>
-    <div><h4>Seguici</h4><ul><li><a href="https://www.instagram.com/tennisclubvialar/" target="_blank" rel="noopener">Instagram</a></li><li><a href="https://www.facebook.com/cstdevialar" target="_blank" rel="noopener">Facebook</a></li><li><a href="https://chat.whatsapp.com/DfALH8CXwwS9tKxs5amval" target="_blank" rel="noopener">Community WhatsApp</a></li></ul></div>
+    <div><h4>Seguici</h4><ul><li><a href="https://www.instagram.com/tennisclubvialar/" target="_blank" rel="noopener noreferrer">Instagram</a></li><li><a href="https://www.facebook.com/cstdevialar" target="_blank" rel="noopener noreferrer">Facebook</a></li><li><a href="https://wa.me/393926218466?text=Ciao!%20Sono%20socio%2Fa%20e%20vorrei%20entrare%20nella%20community%20WhatsApp%20del%20circolo." target="_blank" rel="noopener noreferrer">Community WhatsApp</a></li></ul></div>
   </div>
   <p class="sf-legal">© 2026 Circolo Sportivo Tennis Emilia De Vialar SSD a r.l. · Via Paolo III, 12 · 00165 Roma<br>P.IVA 01196451007 · C.F. 03431140585 · <a href="privacy.html">Privacy e cookie</a></p>
 </div></footer>
 
-<div class="cta-float hide" id="cta"><span id="ctaTxt"></span><a id="ctaBtn" href="#" target="_blank" rel="noopener"></a></div>
+<div class="cta-float hide" id="cta"><span id="ctaTxt"></span><a id="ctaBtn" href="#" target="_blank" rel="noopener noreferrer"></a></div>
 <div class="lb" id="lb" hidden role="dialog" aria-modal="true" aria-label="Locandina a tutto schermo">
   <button class="x" id="lbX">Chiudi ✕</button>
   <button class="nv p" id="lbP" aria-label="Precedente"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><polyline points="15 5 8 12 15 19"/></svg></button>
@@ -1135,7 +1137,7 @@ let nh='';
 $('avlist').innerHTML=AV.length?'<h3>Avvisi</h3>'+AV.map(a=>'<div class="av-row"><span class="av-d">'+(a.finoAl?'fino al '+new Date(a.finoAl).toLocaleDateString('it-IT',{day:'numeric',month:'short'}):'in corso')+'</span><p>'+esc(a.testo)+'</p></div>').join(''):'';
 nh+=NEWS.map((m,i)=>'<button class="ncard poster" data-list="news" data-i="'+i+'" style="border:0;padding:0;cursor:pointer;text-align:left;font:inherit;color:inherit"><div class="pic"><img loading="lazy" src="'+esc(pick(m))+'" alt=""></div><div class="txt"><span class="meta">'+esc(m.cat)+(m.scade?' · fino al '+new Date(m.scade).toLocaleDateString('it-IT',{day:'numeric',month:'long'}):'')+'</span><h3>'+esc(m.titolo)+'</h3></div></button>').join('');
 $('rnews').innerHTML=nh;
-fetch('instagram/posts.json').then(r=>r.json()).then(d=>{$('ig').innerHTML=(d.posts||[]).slice(0,6).map(p=>{const cap=(p.caption||'').normalize('NFKC').split('\n')[0];return '<a href="'+esc(p.permalink)+'" target="_blank" rel="noopener"><img loading="lazy" src="'+esc(p.image)+'" alt="'+esc(cap)+'"></a>'}).join('')}).catch(()=>{});
+fetch('instagram/posts.json').then(r=>r.json()).then(d=>{$('ig').innerHTML=(d.posts||[]).slice(0,6).map(p=>{const cap=(p.caption||'').normalize('NFKC').split('\n')[0];return '<a href="'+esc(p.permalink)+'" target="_blank" rel="noopener noreferrer"><img loading="lazy" src="'+esc(p.image)+'" alt="'+esc(cap)+'"></a>'}).join('')}).catch(()=>{});
 
 /* ---------- circolo ---------- */
 const campo=trova('campi');if(campo){set('campoTesto',campo.testo);$('campoPrezzi').innerHTML=factsHTML(campo.fatti)}
@@ -1164,7 +1166,7 @@ $('perfTiles').innerHTML=[campione,trova('perfezionamento e agonistica','cinque'
 const ad=trova('corsi adulti');if(ad){set('adultiTitolo',ad.titolo);set('adultiTesto',ad.testo)}
 const avO=trova('allenamento avanzato ·'),avP=trova('allenamento avanzato','spendi');
 $('adultiTiles').innerHTML=(ad?tile(Object.assign({},ad,{testo:'Due sere a settimana, tutto il trimestre.'})):'')
- +(avO?'<div class="tile rise span2 av-tile"><p class="k">'+esc(avO.kicker)+'</p><h3>Allenamento avanzato</h3><p>'+esc(avO.testo)+'</p><div class="av-cols"><div><h4>Quando</h4><div class="facts">'+factsHTML(avO.fatti)+'</div></div>'+(avP?'<div><h4>Costi</h4><div class="facts">'+factsHTML(avP.fatti)+'</div><p style="font-size:14px;margin-top:10px">'+esc(avP.testo)+'</p></div>':'')+'</div><a class="btn" style="align-self:flex-start" href="'+WA('Ciao, vorrei informazioni sull\'allenamento avanzato')+'" target="_blank" rel="noopener">Prenota un allenamento</a></div>':'');
+ +(avO?'<div class="tile rise span2 av-tile"><p class="k">'+esc(avO.kicker)+'</p><h3>Allenamento avanzato</h3><p>'+esc(avO.testo)+'</p><div class="av-cols"><div><h4>Quando</h4><div class="facts">'+factsHTML(avO.fatti)+'</div></div>'+(avP?'<div><h4>Costi</h4><div class="facts">'+factsHTML(avP.fatti)+'</div><p style="font-size:14px;margin-top:10px">'+esc(avP.testo)+'</p></div>':'')+'</div><a class="btn" style="align-self:flex-start" href="'+WA('Ciao, vorrei informazioni sull\'allenamento avanzato')+'" target="_blank" rel="noopener noreferrer">Prenota un allenamento</a></div>':'');
 const at=trova('preparazione atletica','forte');if(at){set('atlTitolo',at.titolo);set('atlTesto',at.testo)}
 $('atlTiles').innerHTML=[trova('scegli il tuo obiettivo'),trova('inizia ora'),trova('area fitness')].filter(Boolean).map(s=>tile(s)).join('');
 
@@ -1176,13 +1178,13 @@ const CALS=B.calendario||[];
 $('cal').innerHTML=calHTML(CALS.filter(c=>!/scuola/i.test(c.titolo)));prossimo={};
 $('calScuola').innerHTML=calHTML(CALS.filter(c=>/scuola/i.test(c.titolo)));
 const ts=trova('torneo sociale');const cl=trova('classifica sociale');
-$('torneiTiles').innerHTML=(ts?'<div class="tile rise"><p class="k">'+esc(ts.kicker)+'</p><h3>'+esc(ts.titolo)+'</h3><p>'+esc(ts.testo)+'</p><a class="btn" style="align-self:flex-start" href="'+WA('Ciao, vorrei iscrivermi al Torneo Sociale 2026-27')+'" target="_blank" rel="noopener">Iscriviti su WhatsApp</a></div>':'')
- +(cl?'<div class="tile rise"><p class="k">'+esc(cl.kicker)+'</p><h3>'+esc(cl.titolo)+'</h3><p>'+esc(cl.testo)+'</p><a class="btn" style="align-self:flex-start" href="https://vialadder.com" target="_blank" rel="noopener">Vai a vialadder.com</a></div>':'');
+$('torneiTiles').innerHTML=(ts?'<div class="tile rise"><p class="k">'+esc(ts.kicker)+'</p><h3>'+esc(ts.titolo)+'</h3><p>'+esc(ts.testo)+'</p><a class="btn" style="align-self:flex-start" href="'+WA('Ciao, vorrei iscrivermi al Torneo Sociale 2026-27')+'" target="_blank" rel="noopener noreferrer">Iscriviti su WhatsApp</a></div>':'')
+ +(cl?'<div class="tile rise"><p class="k">'+esc(cl.kicker)+'</p><h3>'+esc(cl.titolo)+'</h3><p>'+esc(cl.testo)+'</p><a class="btn" style="align-self:flex-start" href="https://vialadder.com" target="_blank" rel="noopener noreferrer">Vai a vialadder.com</a></div>':'');
 
 /* ---------- servizi ---------- */
 const sh=trova('shop ufficiale');
 $('servTiles').innerHTML=[trova('cerca compagno'),trova('incordatura'),trova('visite medico'),trova('il nostro staff','team'),trova('feste di compleanno')].filter(Boolean).map(s=>tile(s)).join('')
- +(sh?'<div class="tile rise"><p class="k">'+esc(sh.kicker)+'</p><h3>'+esc(sh.titolo)+'</h3><p>'+esc(sh.testo)+'</p><a class="btn" style="align-self:flex-start" href="https://shop.teamsport-id.com/store-tennis-club-vialar-roma" target="_blank" rel="noopener">Vai allo shop</a><p style="font-size:14px">La password per entrare la trovi in segreteria.</p></div>':'');
+ +(sh?'<div class="tile rise"><p class="k">'+esc(sh.kicker)+'</p><h3>'+esc(sh.titolo)+'</h3><p>'+esc(sh.testo)+'</p><a class="btn" style="align-self:flex-start" href="https://shop.teamsport-id.com/store-tennis-club-vialar-roma" target="_blank" rel="noopener noreferrer">Vai allo shop</a><p style="font-size:14px">La password per entrare la trovi in segreteria.</p></div>':'');
 
 /* ---------- bacheca con filtri ---------- */
 const CATS=['Tutto','Locandine','Video','Foto',...new Set(MEDIA.map(m=>m.cat))];
@@ -1212,7 +1214,7 @@ if(sp)$('logos').innerHTML=sp.sponsor.map(x=>'<div class="rise" style="backgroun
 
 /* ---------- classifica sociale (stesso file della bacheca, da vialadder.com) ---------- */
 fetch('classifica/classifica.json').then(r=>r.json()).then(C=>{
-  $('clSrc').textContent='Aggiornata il '+C.aggiornata+' · fonte vialadder.com';
+  $('clSrc').textContent='Aggiornata il '+C.aggiornata+' · fonte vialadder.com · nomi abbreviati per la privacy dei soci';
   const cats=C.categorie||[];
   $('clTabs').innerHTML=cats.map((c,i)=>'<button role="tab" data-c="'+i+'">'+esc(c.nome.replace(/^fascia/,'Fascia').replace(/^in salita/,'Chi sale'))+'</button>').join('');
   const draw=i=>{const g=cats[i].giocatori||[];
@@ -1272,7 +1274,7 @@ document.querySelectorAll('[data-rail]').forEach(b=>b.onclick=()=>{const r=$(b.d
 /* ---------- pulsante che cambia con la sezione + sotto-menu attivo ---------- */
 const CTA={
  cerca:['Non sai da dove partire? Scrivici','Chiedi a noi',WA('Ciao, vorrei qualche informazione sulle attività del circolo')],
- news:['Vuoi ricevere le novità?','Entra nella community','https://chat.whatsapp.com/DfALH8CXwwS9tKxs5amval'],
+ news:['Vuoi ricevere le novità?','Entra nella community','https://wa.me/393926218466?text=Ciao!%20Sono%20socio%2Fa%20e%20vorrei%20entrare%20nella%20community%20WhatsApp%20del%20circolo.'],
  circolo:['Gioca questa settimana','Prenota un campo',WA('Ciao, vorrei prenotare un campo')],
  scuola:['Porta tuo figlio in campo','Prenota una prova',WA('Ciao! Vorrei prenotare una lezione di prova alla Scuola Tennis per mio figlio/mia figlia.')],
  agonistica:['Vuoi entrare nel Settore tecnico?','Candidati',WA('Ciao, vorrei informazioni sul Settore tecnico per atleti')],
@@ -1287,7 +1289,7 @@ const CTA={
 const cta=$('cta');let curSec=null;
 const so=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const id=e.target.id;curSec=id;
   document.querySelectorAll('.subnav a').forEach(a=>{const on=a.getAttribute('href')==='#'+id;a.classList.toggle('on',on);if(on){const box=a.parentElement;box.scrollTo({left:a.offsetLeft-box.clientWidth/2+a.offsetWidth/2,behavior:reduce?'auto':'smooth'})}});
-  const c=CTA[id];if(c){$('ctaTxt').textContent=c[0];$('ctaBtn').textContent=c[1];$('ctaBtn').href=c[2];$('ctaBtn').target=c[2].startsWith('tel:')?'_self':'_blank';$('ctaBtn').classList.toggle('wa-green',c[2].includes('chat.whatsapp'));cta.classList.remove('hide')}else cta.classList.add('hide')}),{rootMargin:'-45% 0px -50% 0px'});
+  const c=CTA[id];if(c){$('ctaTxt').textContent=c[0];$('ctaBtn').textContent=c[1];$('ctaBtn').href=c[2];$('ctaBtn').target=c[2].startsWith('tel:')?'_self':'_blank';$('ctaBtn').classList.toggle('wa-green',c[2].includes('community'));cta.classList.remove('hide')}else cta.classList.add('hide')}),{rootMargin:'-45% 0px -50% 0px'});
 document.querySelectorAll('section[id]').forEach(s=>so.observe(s));
 
 /* ---------- link interni: scorrimento morbido senza cambiare indirizzo (evita i salti all'inizio) ---------- */

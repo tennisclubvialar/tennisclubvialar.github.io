@@ -15,7 +15,7 @@ const BACHECA = {
     { testo: "Sabato 21 novembre ore 11:00 · Body Flow: open day gratuito di pilates, ingresso libero per tutti e tutte", finoAl: "2026-11-21" },
     { testo: "Sabato 5 dicembre ore 11:00 · Body Flow, pilates per tutti e tutte: lezione singola 10 €, pacchetto 4 lezioni in 30 giorni 30 €. Iscrizioni in segreteria: 392 621 8466", finoAl: "2026-12-05" },
     { testo: "Sabato 28 novembre ore 11:00 · Body Flow, secondo appuntamento di pilates: lezione singola 10 €, pacchetto 4 lezioni in 30 giorni 30 €. Info in segreteria", finoAl: "2026-11-28" },
-    { testo: "Vialar Finals 2026: Valerio De Sanctis è il campione! Finale vinta contro un grande Sergio D'Andrea. Complimenti a tutti gli 8 finalisti!", finoAl: "2026-12-13" },
+    { testo: "Vialar Finals 2026: Valerio D.S. è il campione! Finale vinta contro un grande Sergio D.A. Complimenti a tutti gli 8 finalisti!", finoAl: "2026-12-13" },
     { testo: "Sabato 21 novembre 8:00-14:00 · Move better, play better: valutazione fisioterapica gratuita di 30 minuti, sono rimasti solo 4 posti! Prenota in segreteria", finoAl: "2026-11-21" }
   ],
   /* Torneo Sociale in primo piano: queste categorie girano molto più spesso (iscritti + info), fino al giorno indicato compreso */
@@ -73,8 +73,8 @@ const BACHECA = {
     { immagine: "assets/locandine/body-flow-bacheca.jpg", verticale: "assets/locandine/body-flow-storia.jpg", pieno: true, sfondo: "#140829", finoAl: "2026-11-21", titolo: "Body Flow: open day di pilates" },
     { immagine: "assets/locandine/body-flow-2-bacheca.jpg", verticale: "assets/locandine/body-flow-2-storia.jpg", pieno: true, sfondo: "#140829", finoAl: "2026-11-28", titolo: "Body Flow: secondo appuntamento di pilates" },
     { immagine: "assets/locandine/body-flow-3-bacheca.jpg", verticale: "assets/locandine/body-flow-3-storia.jpg", pieno: true, sfondo: "#140829", finoAl: "2026-12-05", titolo: "Body Flow: sabato 5 dicembre ore 11, pilates" },
-    { immagine: "assets/locandine/vialar-finals-campione-bacheca.jpg", verticale: "assets/locandine/vialar-finals-campione-storia.jpg", pieno: true, sfondo: "#163064", finoAl: "2026-12-20", titolo: "Vialar Finals 2026: Valerio De Sanctis campione" },
-    { immagine: "assets/locandine/vialar-finals-finalisti-bacheca.jpg", verticale: "assets/locandine/vialar-finals-finalisti-storia.jpg", pieno: true, sfondo: "#163064", finoAl: "2026-12-20", titolo: "Vialar Finals 2026: i finalisti Valerio De Sanctis e Sergio D'Andrea" },
+    { immagine: "assets/locandine/vialar-finals-campione-bacheca.jpg", verticale: "assets/locandine/vialar-finals-campione-storia.jpg", pieno: true, sfondo: "#163064", finoAl: "2026-12-20", titolo: "Vialar Finals 2026: Valerio D.S. campione" },
+    { immagine: "assets/locandine/vialar-finals-finalisti-bacheca.jpg", verticale: "assets/locandine/vialar-finals-finalisti-storia.jpg", pieno: true, sfondo: "#163064", finoAl: "2026-12-20", titolo: "Vialar Finals 2026: i finalisti Valerio D.S. e Sergio D.A." },
     { immagine: "assets/locandine/black-friday-breakpoint-bacheca.jpg", verticale: "assets/locandine/black-friday-breakpoint-verticale.jpg", pieno: true, sfondo: "#ffffff", finoAl: "2026-11-28", titolo: "Black Friday Break Point: 30% sulle racchette da tennis per i soci" },
     { immagine: "assets/locandine/open-maschile-tabellone-bacheca-1.jpg", verticale: "assets/locandine/open-maschile-tabellone-storia-1.jpg", pieno: true, sfondo: "#081238", finoAl: "2027-01-15", titolo: "Torneo Sociale Open Maschile: il tabellone fino agli ottavi" },
     { immagine: "assets/locandine/open-maschile-tabellone-bacheca-2.jpg", verticale: "assets/locandine/open-maschile-tabellone-storia-5.jpg", pieno: true, sfondo: "#081238", finoAl: "2027-01-15", titolo: "Torneo Sociale Open Maschile: ottavi, quarti, semifinali e finale" }
@@ -199,8 +199,8 @@ const BACHECA = {
     {
       tipo: "video", finoAl: "2026-12-20", durata: 29,
       kicker: "Vialar Finals 2026",
-      titolo: "Campione Valerio De Sanctis",
-      testo: "Finale vinta contro un grande Sergio D'Andrea. Un pomeriggio di grande tennis: grazie a tutti gli 8 finalisti!",
+      titolo: "Campione Valerio D.S.",
+      testo: "Finale vinta contro un grande Sergio D.A. Un pomeriggio di grande tennis: grazie a tutti gli 8 finalisti!",
       video: "assets/video/vialar-finals-2026.mp4", poster: "assets/video/vialar-finals-2026.jpg"
     },
     {
@@ -293,7 +293,7 @@ const BACHECA = {
       tipo: "galleria", tema: "rosso",
       kicker: "Under 11 · doppio",
       titolo: "Campione italiano!",
-      testo: "Tommaso Maria Salvatori è campione italiano di doppio Under 11! Complimenti a Tommaso e al suo maestro.",
+      testo: "Tommaso M. S. è campione italiano di doppio Under 11! Complimenti a Tommaso e al suo maestro.",
       immagini: ["assets/foto/campione-italiano-locandina.jpg", "assets/foto/campione-italiano-maestro.jpg"],
       durata: 12
     },
@@ -625,7 +625,6 @@ const BACHECA = {
       kicker: "Community WhatsApp",
       titolo: "Non perderti nessun aggiornamento",
       testo: "Entra nella community WhatsApp del T.C. Vialar: novità, eventi e avvisi del circolo direttamente sul tuo telefono.",
-      qr: "assets/qr/whatsapp-gruppo.png",   // https://chat.whatsapp.com/DfALH8CXwwS9tKxs5amval
       qrTesto: "Inquadra ed entra"
     },
     { tipo: "instagram" }

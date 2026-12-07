@@ -18,5 +18,9 @@ def copia(rel):
             sp = os.path.join(root, f); dp = os.path.join(dst, os.path.relpath(sp, src))
             if not os.path.exists(dp) or not filecmp.cmp(sp, dp, shallow=False):
                 os.makedirs(os.path.dirname(dp), exist_ok=True); shutil.copy2(sp, dp); print('copiato', os.path.relpath(sp, src))
-for d in ['instagram', 'classifica', 'assets/locandine', 'assets/video', 'assets/foto', 'assets/viaggi', 'assets/sponsor', 'assets/qr']:
+for d in ['instagram', 'classifica', 'assets/locandine', 'assets/video', 'assets/foto', 'assets/viaggi', 'assets/sponsor']:
     copia(d)
+
+# filtro privacy: nomi dei soci e dei ragazzi abbreviati
+import importlib.util as _u
+_sp=_u.spec_from_file_location('privacy', os.path.join(os.path.dirname(os.path.abspath(__file__)),'privacy.py')); _m=_u.module_from_spec(_sp); _sp.loader.exec_module(_m); _m.applica(dst)
