@@ -15,3 +15,23 @@
     var c=el.parentElement.querySelector('[data-chips]');if(c&&sl.chips)c.innerHTML=sl.chips.map(function(x){return '<span>'+esc(x)+'</span>'}).join('');
   });
 })();
+
+/* Video verticali: partono muti quando sono visibili, audio a richiesta */
+(function(){
+  var vs=document.querySelectorAll('.reel video');if(!vs.length)return;
+  function play(v){var r=v.play();if(r&&r.catch)r.catch(function(){})}
+  var io='IntersectionObserver' in window?new IntersectionObserver(function(es){es.forEach(function(e){var v=e.target;if(e.isIntersecting){if(!v.dataset.paused)play(v)}else v.pause()})},{threshold:.5}):null;
+  vs.forEach(function(v){
+    var box=v.parentElement,b=box.querySelector('.reel-snd');
+    if(io)io.observe(v);else{v.preload='metadata'}
+    box.addEventListener('click',function(e){
+      if(b&&b.contains(e.target))return;
+      if(v.paused){delete v.dataset.paused;play(v)}else{v.dataset.paused=1;v.pause()}
+    });
+    if(b)b.addEventListener('click',function(){
+      var on=v.muted;vs.forEach(function(o){if(o!==v){o.muted=true;var ob=o.parentElement.querySelector('.reel-snd');if(ob){ob.setAttribute('aria-pressed','false');ob.setAttribute('aria-label','Attiva l’audio')}}});
+      v.muted=!on;b.setAttribute('aria-pressed',on?'true':'false');b.setAttribute('aria-label',on?'Disattiva l’audio':'Attiva l’audio');
+      if(on){v.currentTime=0;delete v.dataset.paused;play(v)}
+    });
+  });
+})();
