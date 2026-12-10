@@ -711,6 +711,20 @@ footer.sfoot .sf-cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(
 footer.sfoot h4{font-family:var(--display);color:#fff;font-size:15px;margin:0 0 10px}
 footer.sfoot ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}
 footer.sfoot .sf-legal{border-top:1px solid #1B2A44;margin:30px 0 0;padding-top:20px;line-height:1.6}
+
+/* il metodo */
+#metodo{background:var(--bg-2)}
+.metodo-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:40px}
+.mcard{background:var(--bg);border-radius:22px;padding:26px 24px;display:flex;flex-direction:column;gap:10px;min-width:0}
+.mcard .mn{font-family:var(--display);font-weight:800;font-size:15px;color:var(--acc)}
+.mcard h3{font-family:var(--display);font-size:21px;line-height:1.2;margin:0;letter-spacing:-.01em}
+.mcard p{margin:0;color:var(--ink-2,#4A5672);font-size:16px;line-height:1.5}
+.mpath{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:28px}
+.mpath span{background:var(--bg);border-radius:980px;padding:8px 16px;font-weight:600;font-size:15px}
+.mpath i{font-style:normal;color:var(--acc);font-weight:700}
+.mpath b{color:var(--acc);padding:0 4px}
+@media (max-width:960px){.metodo-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){.metodo-grid{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -720,7 +734,7 @@ footer.sfoot .sf-legal{border-top:1px solid #1B2A44;margin:30px 0 0;padding-top:
   <div class="in">
     <a class="logo" href="#top"><img src="assets/logo-bianco.png" alt=""><span>Tennis Club Vialar</span><small class="addr-top">Via Paolo III, 12 · Roma</small></a>
     <ul>
-      <li><a href="scuola-tennis.html">Scuola Tennis</a></li><li><a href="settore-tecnico.html">Settore tecnico</a></li><li><a href="adulti.html">Adulti</a></li>
+      <li><a href="metodo.html">Il metodo</a></li><li><a href="scuola-tennis.html">Scuola Tennis</a></li><li><a href="settore-tecnico.html">Settore tecnico</a></li><li><a href="adulti.html">Adulti</a></li>
       <li><a href="campi-e-prezzi.html">Campi e prezzi</a></li>
       <li><a href="tornei.html">Tornei</a></li><li><a href="en/" lang="en">EN</a></li>
     </ul>
@@ -729,7 +743,7 @@ footer.sfoot .sf-legal{border-top:1px solid #1B2A44;margin:30px 0 0;padding-top:
   </div>
 </nav>
 <div class="subnav" id="subnav"><div class="in">
-  <a href="#circolo">Il circolo</a><a href="#performance">Settore tecnico</a><a href="#scuola">Scuola Tennis</a><a href="#adulti">Adulti</a><a href="#news">Novità</a><a href="#atletica">Atletica</a><a href="#tornei">Tornei</a><a href="#servizi">Servizi</a><a href="#staff">Staff</a><a href="#cerca">Cosa cerchi</a><a href="#contatti">Contatti</a>
+  <a href="#circolo">Il circolo</a><a href="#metodo">Il metodo</a><a href="#performance">Settore tecnico</a><a href="#scuola">Scuola Tennis</a><a href="#adulti">Adulti</a><a href="#news">Novità</a><a href="#atletica">Atletica</a><a href="#tornei">Tornei</a><a href="#servizi">Servizi</a><a href="#staff">Staff</a><a href="#cerca">Cosa cerchi</a><a href="#contatti">Contatti</a>
 </div></div>
 <div class="avvisi" id="avvisi" hidden><div class="in"><b>Avviso</b><p id="avvisoTxt"></p></div></div>
 
@@ -783,6 +797,22 @@ footer.sfoot .sf-legal{border-top:1px solid #1B2A44;margin:30px 0 0;padding-top:
       <div><h3 style="font-size:28px;font-weight:700;margin-bottom:18px">Diventa socio</h3><p style="color:var(--ink-2);margin-bottom:18px" id="socioTesto"></p><div class="facts" id="socioPrezzi"></div></div>
     </div>
     <div data-rel="circolo"></div>
+  </div>
+</section>
+
+<section id="metodo">
+  <div class="in">
+    <p class="eyebrow rise">Il metodo Vialar</p>
+    <h2 class="h2 rise">Un solo metodo, a tutti i livelli.</h2>
+    <p class="lead rise" style="margin-top:18px">Dal bambino che prende in mano la racchetta per la prima volta all’agonista, fino all’adulto che inizia: maestri e preparatori lavorano con un metodo comune e condiviso. Stesso modo di insegnare, stesso linguaggio, stessi obiettivi.</p>
+    <div class="metodo-grid rise">
+      <div class="mcard"><span class="mn">01</span><h3>Si gioca da subito</h3><p>Dalla prima lezione si gioca a tennis: la tecnica nasce dalle situazioni di gioco.</p></div>
+      <div class="mcard"><span class="mn">02</span><h3>Lo stesso linguaggio</h3><p>Tutti i maestri usano le stesse parole e le stesse progressioni. Cambi gruppo o maestro, il metodo resta lo stesso.</p></div>
+      <div class="mcard"><span class="mn">03</span><h3>Tennis e corpo insieme</h3><p>La preparazione atletica fa parte del metodo: coordinazione da piccoli, forza e prevenzione da grandi.</p></div>
+      <div class="mcard"><span class="mn">04</span><h3>Uno staff che lavora insieme</h3><p>Il direttore tecnico coordina maestri e preparatori, con linee guida scritte e formazione interna.</p></div>
+    </div>
+    <div class="mpath rise"><span>Minitennis</span><i>›</i><span>Scuola Tennis</span><i>›</i><span>Settore tecnico</span><b>+</b><span>Adulti</span></div>
+    <p class="more rise"><a class="more-btn" href="metodo.html">Scopri il metodo <span aria-hidden="true">›</span></a></p>
   </div>
 </section>
 
@@ -1025,7 +1055,7 @@ footer.sfoot .sf-legal{border-top:1px solid #1B2A44;margin:30px 0 0;padding-top:
 <footer class="sfoot" style="padding-bottom:calc(96px + env(safe-area-inset-bottom,0px))"><div class="in">
   <div class="sf-cols">
     <div><h4>Tennis Club Vialar</h4><ul><li>Via Paolo III, 12 · Roma</li><li><a href="https://www.google.com/maps/search/?api=1&query=Tennis+Club+Vialar+Via+Paolo+III+12+Roma" target="_blank" rel="noopener noreferrer">Indicazioni su Google Maps</a></li><li><a href="https://g.page/r/CXh-i2Dn9xjAEAE/review" target="_blank" rel="noopener noreferrer">Lascia una recensione</a></li></ul></div>
-    <div><h4>Attività</h4><ul><li><a href="scuola-tennis.html">Scuola Tennis</a></li><li><a href="settore-tecnico.html">Settore tecnico</a></li><li><a href="adulti.html">Adulti e preparazione atletica</a></li><li><a href="tornei.html">Tornei e classifica</a></li><li><a href="campi-e-prezzi.html">Campi e prezzi</a></li><li><a href="regolamento.html">Regolamento</a></li><li><a href="en/" lang="en">English</a></li></ul></div>
+    <div><h4>Attività</h4><ul><li><a href="metodo.html">Il metodo</a></li><li><a href="scuola-tennis.html">Scuola Tennis</a></li><li><a href="settore-tecnico.html">Settore tecnico</a></li><li><a href="adulti.html">Adulti e preparazione atletica</a></li><li><a href="tornei.html">Tornei e classifica</a></li><li><a href="campi-e-prezzi.html">Campi e prezzi</a></li><li><a href="regolamento.html">Regolamento</a></li><li><a href="en/" lang="en">English</a></li></ul></div>
     <div><h4>Seguici</h4><ul><li><a href="https://www.instagram.com/tennisclubvialar/" target="_blank" rel="noopener noreferrer">Instagram</a></li><li><a href="https://www.facebook.com/cstdevialar" target="_blank" rel="noopener noreferrer">Facebook</a></li><li><a href="https://wa.me/393926218466?text=Ciao!%20Sono%20socio%2Fa%20e%20vorrei%20entrare%20nella%20community%20WhatsApp%20del%20circolo." target="_blank" rel="noopener noreferrer">Community WhatsApp</a></li></ul></div>
   </div>
   <p class="sf-legal">© 2026 Circolo Sportivo Tennis Emilia De Vialar SSD a r.l. · Via Paolo III, 12 · 00165 Roma<br>P.IVA 01196451007 · C.F. 03431140585 · <a href="privacy.html">Privacy e cookie</a></p>
